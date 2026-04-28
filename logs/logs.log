@@ -1,0 +1,815 @@
+[INFO ] 2026-04-22 11:51:15.629 [main] DPExcel - Reading Excel file from path: C:\Users\Sowndariya\Desktop\Expleo\TestNG\tutorialNinja/src/test/resources/TestData.xlsx
+[INFO ] 2026-04-22 11:51:15.631 [main] DPExcel - Triggered from method: loginTest
+[INFO ] 2026-04-22 11:51:15.631 [main] DPExcel - Fetching data from Sheet1
+[INFO ] 2026-04-22 11:51:15.631 [main] DPExcel - Opening Excel file: C:\Users\Sowndariya\Desktop\Expleo\TestNG\tutorialNinja/src/test/resources/TestData.xlsx
+[DEBUG] 2026-04-22 11:51:15.804 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 11:51:15.808 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 11:51:15.813 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 11:51:16.164 [main] DPExcel - Total rows: 4
+[INFO ] 2026-04-22 11:51:16.164 [main] DPExcel - Total columns: 3
+[INFO ] 2026-04-22 11:51:16.171 [main] DPExcel - Excel data read successfully for sheet: Sheet1
+[INFO ] 2026-04-22 11:51:16.187 [main] BaseTest - Starting browser setup
+[INFO ] 2026-04-22 11:51:18.115 [main] BaseTest - Browser launched successfully
+[INFO ] 2026-04-22 11:51:18.134 [main] BaseTest - Login Test Started
+[INFO ] 2026-04-22 11:51:18.134 [main] BaseTest - Input Email: sowndariya@gmail.com
+[INFO ] 2026-04-22 11:51:19.204 [main] BaseTest - Valid login scenario
+[INFO ] 2026-04-22 11:51:20.472 [main] BaseTest - Login successful
+[INFO ] 2026-04-22 11:51:20.472 [main] BaseTest - Login Test Completed
+[INFO ] 2026-04-22 11:51:20.477 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 11:51:20.674 [main] BaseTest - Browser closed successfully
+[INFO ] 2026-04-22 11:51:20.675 [main] BaseTest - Starting browser setup
+[INFO ] 2026-04-22 11:51:21.421 [main] BaseTest - Browser launched successfully
+[INFO ] 2026-04-22 11:51:21.424 [main] BaseTest - Login Test Started
+[INFO ] 2026-04-22 11:51:21.424 [main] BaseTest - Input Email: sownd@gmail.com
+[WARN ] 2026-04-22 11:51:23.661 [main] BaseTest - Invalid login scenario
+[INFO ] 2026-04-22 11:51:23.708 [main] BaseTest - Error message displayed as expected
+[INFO ] 2026-04-22 11:51:23.708 [main] BaseTest - Login Test Completed
+[INFO ] 2026-04-22 11:51:23.711 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 11:51:23.868 [main] BaseTest - Browser closed successfully
+[INFO ] 2026-04-22 11:51:23.869 [main] BaseTest - Starting browser setup
+[INFO ] 2026-04-22 11:51:24.595 [main] BaseTest - Browser launched successfully
+[INFO ] 2026-04-22 11:51:24.599 [main] BaseTest - Login Test Started
+[INFO ] 2026-04-22 11:51:24.599 [main] BaseTest - Input Email: sowndariya@gmail.com
+[WARN ] 2026-04-22 11:51:25.566 [main] BaseTest - Invalid login scenario
+[INFO ] 2026-04-22 11:51:26.229 [main] BaseTest - Error message displayed as expected
+[INFO ] 2026-04-22 11:51:26.229 [main] BaseTest - Login Test Completed
+[INFO ] 2026-04-22 11:51:26.232 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 11:51:26.384 [main] BaseTest - Browser closed successfully
+[INFO ] 2026-04-22 11:51:26.387 [main] DPExcel - Reading Excel file from path: C:\Users\Sowndariya\Desktop\Expleo\TestNG\tutorialNinja/src/test/resources/TestData.xlsx
+[INFO ] 2026-04-22 11:51:26.388 [main] DPExcel - Triggered from method: searchTest
+[INFO ] 2026-04-22 11:51:26.388 [main] DPExcel - Fetching data from Sheet2
+[INFO ] 2026-04-22 11:51:26.388 [main] DPExcel - Opening Excel file: C:\Users\Sowndariya\Desktop\Expleo\TestNG\tutorialNinja/src/test/resources/TestData.xlsx
+[DEBUG] 2026-04-22 11:51:26.394 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 11:51:26.396 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 11:51:26.398 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 11:51:26.413 [main] DPExcel - Total rows: 6
+[INFO ] 2026-04-22 11:51:26.413 [main] DPExcel - Total columns: 2
+[INFO ] 2026-04-22 11:51:26.414 [main] DPExcel - Excel data read successfully for sheet: Sheet2
+[INFO ] 2026-04-22 11:51:26.416 [main] BaseTest - Starting browser setup
+[INFO ] 2026-04-22 11:51:27.129 [main] BaseTest - Browser launched successfully
+[INFO ] 2026-04-22 11:51:27.132 [main] BaseTest - Search Test Started
+[INFO ] 2026-04-22 11:51:27.134 [main] BaseTest - Search Keyword: iphone
+[INFO ] 2026-04-22 11:51:28.126 [main] BaseTest - Valid search scenario
+[INFO ] 2026-04-22 11:51:28.142 [main] BaseTest - Search results found
+[INFO ] 2026-04-22 11:51:28.142 [main] BaseTest - Search Test Completed
+[INFO ] 2026-04-22 11:51:28.144 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 11:51:28.312 [main] BaseTest - Browser closed successfully
+[INFO ] 2026-04-22 11:51:28.313 [main] BaseTest - Starting browser setup
+[INFO ] 2026-04-22 11:51:29.044 [main] BaseTest - Browser launched successfully
+[INFO ] 2026-04-22 11:51:29.049 [main] BaseTest - Search Test Started
+[INFO ] 2026-04-22 11:51:29.049 [main] BaseTest - Search Keyword: mac
+[INFO ] 2026-04-22 11:51:30.786 [main] BaseTest - Valid search scenario
+[INFO ] 2026-04-22 11:51:30.805 [main] BaseTest - Search results found
+[INFO ] 2026-04-22 11:51:30.805 [main] BaseTest - Search Test Completed
+[INFO ] 2026-04-22 11:51:30.809 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 11:51:30.975 [main] BaseTest - Browser closed successfully
+[INFO ] 2026-04-22 11:51:30.976 [main] BaseTest - Starting browser setup
+[INFO ] 2026-04-22 11:51:31.713 [main] BaseTest - Browser launched successfully
+[INFO ] 2026-04-22 11:51:31.717 [main] BaseTest - Search Test Started
+[INFO ] 2026-04-22 11:51:31.717 [main] BaseTest - Search Keyword: xyz
+[WARN ] 2026-04-22 11:51:32.847 [main] BaseTest - Invalid search scenario
+[INFO ] 2026-04-22 11:51:32.877 [main] BaseTest - No product message displayed as expected
+[INFO ] 2026-04-22 11:51:32.878 [main] BaseTest - Search Test Completed
+[INFO ] 2026-04-22 11:51:32.884 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 11:51:33.068 [main] BaseTest - Browser closed successfully
+[INFO ] 2026-04-22 11:51:33.069 [main] BaseTest - Starting browser setup
+[INFO ] 2026-04-22 11:51:33.926 [main] BaseTest - Browser launched successfully
+[INFO ] 2026-04-22 11:51:33.932 [main] BaseTest - Search Test Started
+[INFO ] 2026-04-22 11:51:33.933 [main] BaseTest - Search Keyword: 
+[WARN ] 2026-04-22 11:51:35.212 [main] BaseTest - Invalid search scenario
+[INFO ] 2026-04-22 11:51:35.230 [main] BaseTest - No product message displayed as expected
+[INFO ] 2026-04-22 11:51:35.231 [main] BaseTest - Search Test Completed
+[INFO ] 2026-04-22 11:51:35.234 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 11:51:35.371 [main] BaseTest - Browser closed successfully
+[INFO ] 2026-04-22 11:51:35.373 [main] BaseTest - Starting browser setup
+[INFO ] 2026-04-22 11:51:36.067 [main] BaseTest - Browser launched successfully
+[INFO ] 2026-04-22 11:51:36.070 [main] BaseTest - Search Test Started
+[INFO ] 2026-04-22 11:51:36.070 [main] BaseTest - Search Keyword: 
+[WARN ] 2026-04-22 11:51:37.141 [main] BaseTest - Invalid search scenario
+[INFO ] 2026-04-22 11:51:37.159 [main] BaseTest - No product message displayed as expected
+[INFO ] 2026-04-22 11:51:37.159 [main] BaseTest - Search Test Completed
+[INFO ] 2026-04-22 11:51:37.175 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 11:51:37.337 [main] BaseTest - Browser closed successfully
+[DEBUG] 2026-04-22 11:56:37.464 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 11:56:37.468 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 11:56:37.471 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[DEBUG] 2026-04-22 11:56:37.897 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 11:56:37.899 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 11:56:37.900 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[DEBUG] 2026-04-22 12:03:56.731 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:03:56.737 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:03:56.739 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[DEBUG] 2026-04-22 12:04:02.923 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:04:02.924 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:04:02.925 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[DEBUG] 2026-04-22 12:04:02.954 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:04:02.956 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:04:02.957 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[DEBUG] 2026-04-22 12:06:06.997 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:06:07.002 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:06:07.003 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 12:06:07.412 [main] BaseTest - Launching browser
+[INFO ] 2026-04-22 12:06:08.638 [main] BaseTest - Browser launched
+[WARN ] 2026-04-22 12:06:08.647 [main] BaseTest - Invalid Login Test Started
+[WARN ] 2026-04-22 12:06:08.647 [main] BaseTest - Email: sownd@gmail.com
+[INFO ] 2026-04-22 12:06:10.727 [main] BaseTest - Error message displayed correctly
+[INFO ] 2026-04-22 12:06:10.734 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:06:10.895 [main] BaseTest - Browser closed
+[INFO ] 2026-04-22 12:06:10.897 [main] BaseTest - Launching browser
+[INFO ] 2026-04-22 12:06:11.646 [main] BaseTest - Browser launched
+[WARN ] 2026-04-22 12:06:11.650 [main] BaseTest - Invalid Login Test Started
+[WARN ] 2026-04-22 12:06:11.651 [main] BaseTest - Email: sowndariya@gmail.com
+[INFO ] 2026-04-22 12:06:13.626 [main] BaseTest - Error message displayed correctly
+[INFO ] 2026-04-22 12:06:13.630 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:06:13.793 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 12:06:13.804 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:06:13.804 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:06:13.806 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[DEBUG] 2026-04-22 12:06:13.832 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:06:13.834 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:06:13.835 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[DEBUG] 2026-04-22 12:21:27.177 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:21:27.187 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:21:27.189 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[DEBUG] 2026-04-22 12:21:41.611 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:21:41.613 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:21:41.615 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[DEBUG] 2026-04-22 12:22:10.058 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:22:10.062 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:22:10.063 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[DEBUG] 2026-04-22 12:26:23.875 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:26:23.883 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:26:23.886 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[DEBUG] 2026-04-22 12:26:33.616 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:26:33.618 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:26:33.619 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[DEBUG] 2026-04-22 12:27:02.321 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:27:02.326 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:27:02.327 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[DEBUG] 2026-04-22 12:30:28.386 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:30:28.396 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:30:28.399 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[DEBUG] 2026-04-22 12:30:38.841 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:30:38.844 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:30:38.845 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[DEBUG] 2026-04-22 12:30:54.905 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:30:54.906 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:30:54.908 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[DEBUG] 2026-04-22 12:38:40.697 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:38:40.704 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:38:40.707 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 12:38:41.337 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 12:38:43.525 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-22 12:38:43.561 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-22 12:38:43.561 [main] BaseTest - Testing with Email: sownd@gmail.com
+[INFO ] 2026-04-22 12:38:45.543 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-22 12:38:45.554 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:38:45.555 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:38:45.981 [main] BaseTest - Browser closed
+[INFO ] 2026-04-22 12:38:45.984 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 12:38:47.211 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-22 12:38:47.215 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-22 12:38:47.217 [main] BaseTest - Testing with Email: sowndariya@gmail.com
+[INFO ] 2026-04-22 12:38:49.121 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-22 12:38:49.127 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:38:49.127 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:38:49.403 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 12:38:49.420 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:38:49.422 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:38:49.424 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 12:38:49.466 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 12:38:50.781 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 12:38:50.789 [main] BaseTest - Search Test started
+[INFO ] 2026-04-22 12:38:50.790 [main] BaseTest - Keyword: mac
+[INFO ] 2026-04-22 12:38:52.254 [main] BaseTest - Search executed
+[INFO ] 2026-04-22 12:38:52.263 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:38:52.264 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:38:52.493 [main] BaseTest - Browser closed
+[INFO ] 2026-04-22 12:38:52.495 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 12:38:53.581 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 12:38:53.586 [main] BaseTest - Search Test started
+[INFO ] 2026-04-22 12:38:53.587 [main] BaseTest - Keyword: xyz
+[INFO ] 2026-04-22 12:39:04.813 [main] BaseTest - Search executed
+[INFO ] 2026-04-22 12:39:04.820 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:39:04.821 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:39:05.122 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 12:39:05.140 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:39:05.143 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:39:05.146 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 12:39:05.202 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 12:39:06.479 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 12:39:06.485 [main] BaseTest - Valid Login Test
+[INFO ] 2026-04-22 12:39:06.485 [main] BaseTest - Email: sowndariya@gmail.com
+[ERROR] 2026-04-22 12:39:07.863 [main] BaseTest - Valid login failed
+java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at com.test.base.BaseTest.validLoginTest(BaseTest.java:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+[INFO ] 2026-04-22 12:39:07.872 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:39:07.872 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:39:08.147 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 12:39:22.569 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:39:22.578 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:39:22.581 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 12:39:23.326 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 12:39:25.700 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-22 12:39:25.732 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-22 12:39:25.732 [main] BaseTest - Testing with Email: sownd@gmail.com
+[INFO ] 2026-04-22 12:39:27.291 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-22 12:39:27.302 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:39:27.303 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:39:27.713 [main] BaseTest - Browser closed
+[INFO ] 2026-04-22 12:39:27.716 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 12:39:29.037 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-22 12:39:29.042 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-22 12:39:29.042 [main] BaseTest - Testing with Email: sowndariya@gmail.com
+[INFO ] 2026-04-22 12:39:30.491 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-22 12:39:30.494 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:39:30.495 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:39:31.000 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 12:39:31.014 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:39:31.016 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:39:31.019 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 12:39:31.060 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 12:39:32.126 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 12:39:32.130 [main] BaseTest - Search Test started
+[INFO ] 2026-04-22 12:39:32.131 [main] BaseTest - Keyword: mac
+[INFO ] 2026-04-22 12:39:33.440 [main] BaseTest - Search executed
+[INFO ] 2026-04-22 12:39:33.448 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:39:33.449 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:39:33.730 [main] BaseTest - Browser closed
+[INFO ] 2026-04-22 12:39:33.731 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 12:39:35.021 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 12:39:35.027 [main] BaseTest - Search Test started
+[INFO ] 2026-04-22 12:39:35.027 [main] BaseTest - Keyword: xyz
+[INFO ] 2026-04-22 12:39:46.515 [main] BaseTest - Search executed
+[INFO ] 2026-04-22 12:39:46.523 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:39:46.523 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:39:46.902 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 12:39:46.912 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 12:39:46.913 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 12:39:46.916 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 12:39:46.946 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 12:39:48.074 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 12:39:48.080 [main] BaseTest - Valid Login Test
+[INFO ] 2026-04-22 12:39:48.084 [main] BaseTest - Email: sowndariya@gmail.com
+[INFO ] 2026-04-22 12:39:50.174 [main] BaseTest - Login successful
+[INFO ] 2026-04-22 12:39:50.180 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:39:50.181 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 12:39:50.424 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 14:11:37.175 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 14:11:37.179 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 14:11:37.180 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 14:11:37.486 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:11:39.789 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 14:11:39.802 [main] BaseTest - Valid Login Test
+[INFO ] 2026-04-22 14:11:39.802 [main] BaseTest - Email: sowndariya@gmail.com
+[INFO ] 2026-04-22 14:11:42.019 [main] BaseTest - Login successful
+[INFO ] 2026-04-22 14:11:42.028 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:11:42.029 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:11:42.213 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 14:11:59.236 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 14:11:59.241 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 14:11:59.242 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 14:11:59.524 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:12:00.762 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-22 14:12:00.774 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-22 14:12:00.774 [main] BaseTest - Testing with Email: sownd@gmail.com
+[INFO ] 2026-04-22 14:12:03.056 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-22 14:12:03.081 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:12:03.082 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:12:03.318 [main] BaseTest - Browser closed
+[INFO ] 2026-04-22 14:12:03.319 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:12:04.348 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-22 14:12:04.405 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-22 14:12:04.406 [main] BaseTest - Testing with Email: sowndariya@gmail.com
+[INFO ] 2026-04-22 14:12:06.649 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-22 14:12:06.661 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:12:06.664 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:12:07.019 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 14:12:07.028 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 14:12:07.030 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 14:12:07.031 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 14:12:07.056 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:12:08.128 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 14:12:08.141 [main] BaseTest - Search Test started
+[INFO ] 2026-04-22 14:12:08.142 [main] BaseTest - Keyword: mac
+[INFO ] 2026-04-22 14:12:09.599 [main] BaseTest - Search executed
+[INFO ] 2026-04-22 14:12:09.613 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:12:09.613 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:12:10.261 [main] BaseTest - Browser closed
+[INFO ] 2026-04-22 14:12:10.263 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:12:11.369 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 14:12:11.384 [main] BaseTest - Search Test started
+[INFO ] 2026-04-22 14:12:11.386 [main] BaseTest - Keyword: xyz
+[INFO ] 2026-04-22 14:12:22.798 [main] BaseTest - Search executed
+[INFO ] 2026-04-22 14:12:22.801 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:12:22.802 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:12:22.998 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 14:12:23.007 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 14:12:23.008 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 14:12:23.009 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 14:12:23.036 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:12:23.784 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 14:12:23.789 [main] BaseTest - Valid Login Test
+[INFO ] 2026-04-22 14:12:23.791 [main] BaseTest - Email: sowndariya@gmail.com
+[ERROR] 2026-04-22 14:12:25.445 [main] BaseTest - Valid login failed
+java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at com.test.base.BaseTest.validLoginTest(BaseTest.java:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+[INFO ] 2026-04-22 14:12:25.460 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:12:25.461 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:12:25.644 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 14:13:16.897 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 14:13:16.901 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 14:13:16.902 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 14:13:17.221 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:13:18.408 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-22 14:13:18.418 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-22 14:13:18.419 [main] BaseTest - Testing with Email: sownd@gmail.com
+[INFO ] 2026-04-22 14:13:20.132 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-22 14:13:20.142 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:13:20.142 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:13:20.358 [main] BaseTest - Browser closed
+[INFO ] 2026-04-22 14:13:20.359 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:13:21.136 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-22 14:13:21.162 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-22 14:13:21.180 [main] BaseTest - Testing with Email: sowndariya@gmail.com
+[INFO ] 2026-04-22 14:13:23.231 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-22 14:13:23.236 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:13:23.237 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:13:23.544 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 14:13:23.562 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 14:13:23.563 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 14:13:23.565 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 14:13:23.595 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:13:24.765 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 14:13:24.778 [main] BaseTest - Search Test started
+[INFO ] 2026-04-22 14:13:24.778 [main] BaseTest - Keyword: mac
+[INFO ] 2026-04-22 14:13:26.130 [main] BaseTest - Search executed
+[INFO ] 2026-04-22 14:13:26.160 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:13:26.160 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:13:26.779 [main] BaseTest - Browser closed
+[INFO ] 2026-04-22 14:13:26.781 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:13:27.908 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 14:13:27.937 [main] BaseTest - Search Test started
+[INFO ] 2026-04-22 14:13:27.943 [main] BaseTest - Keyword: xyz
+[INFO ] 2026-04-22 14:13:39.530 [main] BaseTest - Search executed
+[INFO ] 2026-04-22 14:13:39.532 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:13:39.532 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:13:39.710 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 14:13:39.715 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 14:13:39.717 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 14:13:39.718 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 14:13:39.736 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:13:40.475 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 14:13:40.479 [main] BaseTest - Valid Login Test
+[INFO ] 2026-04-22 14:13:40.480 [main] BaseTest - Email: sowndariya@gmail.com
+[ERROR] 2026-04-22 14:13:41.805 [main] BaseTest - Valid login failed
+java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at com.test.base.BaseTest.validLoginTest(BaseTest.java:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+[INFO ] 2026-04-22 14:13:41.858 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:13:41.859 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:13:43.374 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 14:16:34.656 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 14:16:34.671 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 14:16:34.673 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 14:16:35.371 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:16:37.649 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-22 14:16:37.790 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-22 14:16:37.793 [main] BaseTest - Testing with Email: sownd@gmail.com
+[INFO ] 2026-04-22 14:16:40.384 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-22 14:16:40.416 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:16:40.417 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:16:40.886 [main] BaseTest - Browser closed
+[INFO ] 2026-04-22 14:16:40.888 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:16:42.184 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-22 14:16:42.194 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-22 14:16:42.198 [main] BaseTest - Testing with Email: sowndariya@gmail.com
+[INFO ] 2026-04-22 14:16:44.810 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-22 14:16:44.814 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:16:44.815 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:16:45.007 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 14:16:45.016 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 14:16:45.017 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 14:16:45.018 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 14:16:45.046 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:16:46.022 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 14:16:46.035 [main] BaseTest - Search Test started
+[INFO ] 2026-04-22 14:16:46.039 [main] BaseTest - Keyword: mac
+[INFO ] 2026-04-22 14:16:47.460 [main] BaseTest - Search executed
+[INFO ] 2026-04-22 14:16:47.476 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:16:47.476 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:16:47.761 [main] BaseTest - Browser closed
+[INFO ] 2026-04-22 14:16:47.764 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:16:48.878 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 14:16:48.895 [main] BaseTest - Search Test started
+[INFO ] 2026-04-22 14:16:48.899 [main] BaseTest - Keyword: xyz
+[INFO ] 2026-04-22 14:17:00.414 [main] BaseTest - Search executed
+[INFO ] 2026-04-22 14:17:00.417 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:17:00.419 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:17:00.615 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 14:17:00.625 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 14:17:00.626 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 14:17:00.627 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 14:17:00.649 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:17:01.464 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 14:17:01.466 [main] BaseTest - Valid Login Test
+[INFO ] 2026-04-22 14:17:01.467 [main] BaseTest - Email: sowndariya@gmail.com
+[INFO ] 2026-04-22 14:17:05.370 [main] BaseTest - Login successful
+[INFO ] 2026-04-22 14:17:05.373 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:17:05.374 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:17:05.615 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 14:20:14.364 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 14:20:14.372 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 14:20:14.375 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 14:20:15.016 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:20:17.913 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-22 14:20:18.019 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-22 14:20:18.021 [main] BaseTest - Testing with Email: sownd@gmail.com
+[INFO ] 2026-04-22 14:20:20.651 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-22 14:20:20.659 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:20:20.660 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:20:20.927 [main] BaseTest - Browser closed
+[INFO ] 2026-04-22 14:20:20.928 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:20:21.761 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-22 14:20:21.775 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-22 14:20:21.785 [main] BaseTest - Testing with Email: sowndariya@gmail.com
+[INFO ] 2026-04-22 14:20:24.659 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-22 14:20:24.667 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:20:24.667 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:20:24.872 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 14:20:24.877 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 14:20:24.878 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 14:20:24.880 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 14:20:24.903 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:20:25.723 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 14:20:25.774 [main] BaseTest - Search Test started
+[INFO ] 2026-04-22 14:20:25.774 [main] BaseTest - Keyword: mac
+[INFO ] 2026-04-22 14:20:27.039 [main] BaseTest - Search executed
+[INFO ] 2026-04-22 14:20:27.057 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:20:27.058 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:20:27.349 [main] BaseTest - Browser closed
+[INFO ] 2026-04-22 14:20:27.351 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:20:28.520 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 14:20:28.538 [main] BaseTest - Search Test started
+[INFO ] 2026-04-22 14:20:28.539 [main] BaseTest - Keyword: xyz
+[INFO ] 2026-04-22 14:20:39.704 [main] BaseTest - Search executed
+[INFO ] 2026-04-22 14:20:39.708 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:20:39.708 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:20:40.165 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 14:20:40.174 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 14:20:40.176 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 14:20:40.178 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 14:20:40.202 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:20:42.193 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 14:20:42.200 [main] BaseTest - Valid Login Test
+[INFO ] 2026-04-22 14:20:42.206 [main] BaseTest - Email: sowndariya@gmail.com
+[INFO ] 2026-04-22 14:20:45.992 [main] BaseTest - Login successful
+[INFO ] 2026-04-22 14:20:45.998 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:20:45.998 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:20:46.273 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 14:25:59.152 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 14:25:59.156 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 14:25:59.158 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 14:25:59.479 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:26:00.628 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 14:26:00.639 [main] BaseTest - Valid Login Test
+[INFO ] 2026-04-22 14:26:00.640 [main] BaseTest - Email: sowndariya@gmail.com
+[INFO ] 2026-04-22 14:26:03.250 [main] BaseTest - Login successful
+[INFO ] 2026-04-22 14:26:03.256 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:26:03.256 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:26:03.472 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 14:28:48.280 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 14:28:48.285 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 14:28:48.286 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 14:28:48.552 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:28:49.692 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 14:28:49.696 [main] BaseTest - Valid Login Test
+[INFO ] 2026-04-22 14:28:49.696 [main] BaseTest - Email: sowndariya@gmail.com
+[INFO ] 2026-04-22 14:28:51.511 [main] BaseTest - Login successful
+[INFO ] 2026-04-22 14:28:51.516 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:28:51.516 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:28:51.715 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-22 14:31:57.011 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-22 14:31:57.015 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-22 14:31:57.017 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-22 14:31:57.287 [main] BaseTest - Starting browser
+[INFO ] 2026-04-22 14:31:58.335 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-22 14:31:58.340 [main] BaseTest - Valid Login Test
+[INFO ] 2026-04-22 14:31:58.341 [main] BaseTest - Email: sowndariya@gmail.com
+[INFO ] 2026-04-22 14:32:00.064 [main] BaseTest - Login successful
+[INFO ] 2026-04-22 14:32:00.075 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:32:00.075 [main] BaseTest - Closing browser
+[INFO ] 2026-04-22 14:32:00.278 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-28 05:59:50.758 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-28 05:59:50.802 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-28 05:59:50.807 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-28 05:59:52.130 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:00:06.761 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-28 06:00:07.255 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-28 06:00:07.255 [main] BaseTest - Testing with Email: sownd@gmail.com
+[INFO ] 2026-04-28 06:00:15.466 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-28 06:00:15.505 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:00:15.507 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:00:16.698 [main] BaseTest - Browser closed
+[INFO ] 2026-04-28 06:00:16.701 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:00:19.439 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-28 06:00:19.467 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-28 06:00:19.474 [main] BaseTest - Testing with Email: sowndariya@gmail.com
+[INFO ] 2026-04-28 06:00:25.371 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-28 06:00:25.380 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:00:25.381 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:00:25.864 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-28 06:00:26.027 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-28 06:00:26.031 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-28 06:00:26.033 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-28 06:00:26.124 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:00:28.052 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-28 06:00:28.107 [main] BaseTest - Search Test started
+[INFO ] 2026-04-28 06:00:28.113 [main] BaseTest - Keyword: mac
+[INFO ] 2026-04-28 06:00:32.896 [main] BaseTest - Search executed
+[INFO ] 2026-04-28 06:00:32.919 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:00:32.921 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:00:34.729 [main] BaseTest - Browser closed
+[INFO ] 2026-04-28 06:00:34.733 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:00:36.665 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-28 06:00:36.698 [main] BaseTest - Search Test started
+[INFO ] 2026-04-28 06:00:36.699 [main] BaseTest - Keyword: xyz
+[INFO ] 2026-04-28 06:00:50.681 [main] BaseTest - Search executed
+[INFO ] 2026-04-28 06:00:50.695 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:00:50.696 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:00:53.145 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-28 06:00:53.166 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-28 06:00:53.167 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-28 06:00:53.172 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-28 06:00:53.240 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:00:55.176 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-28 06:00:55.203 [main] BaseTest - Valid Login Test
+[INFO ] 2026-04-28 06:00:55.205 [main] BaseTest - Email: sowndariya@gmail.com
+[INFO ] 2026-04-28 06:01:00.552 [main] BaseTest - Login successful
+[INFO ] 2026-04-28 06:01:00.573 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:01:00.575 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:01:01.179 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-28 06:09:43.646 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-28 06:09:43.662 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-28 06:09:43.666 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-28 06:09:44.911 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:09:49.404 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-28 06:09:49.579 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-28 06:09:49.580 [main] BaseTest - Testing with Email: sownd@gmail.com
+[INFO ] 2026-04-28 06:09:54.567 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-28 06:09:54.609 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:09:55.890 [main] BaseTest - Browser closed
+[INFO ] 2026-04-28 06:09:55.894 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:09:58.406 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-28 06:09:58.427 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-28 06:09:58.434 [main] BaseTest - Testing with Email: sowndariya@gmail.com
+[INFO ] 2026-04-28 06:10:08.952 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-28 06:10:08.970 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:10:09.791 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-28 06:10:09.819 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-28 06:10:09.826 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-28 06:10:09.830 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-28 06:10:09.905 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:10:13.128 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-28 06:10:13.155 [main] BaseTest - Search Test started
+[INFO ] 2026-04-28 06:10:13.160 [main] BaseTest - Keyword: mac
+[INFO ] 2026-04-28 06:10:17.075 [main] BaseTest - Search executed
+[INFO ] 2026-04-28 06:10:17.097 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:10:18.147 [main] BaseTest - Browser closed
+[INFO ] 2026-04-28 06:10:18.168 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:10:19.897 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-28 06:10:19.928 [main] BaseTest - Search Test started
+[INFO ] 2026-04-28 06:10:19.929 [main] BaseTest - Keyword: xyz
+[INFO ] 2026-04-28 06:10:33.440 [main] BaseTest - Search executed
+[INFO ] 2026-04-28 06:10:33.447 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:10:34.707 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-28 06:10:34.724 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-28 06:10:34.726 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-28 06:10:34.728 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-28 06:10:34.776 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:10:36.701 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-28 06:10:36.725 [main] BaseTest - Valid Login Test
+[INFO ] 2026-04-28 06:10:36.731 [main] BaseTest - Email: sowndariya@gmail.com
+[INFO ] 2026-04-28 06:10:42.489 [main] BaseTest - Login successful
+[INFO ] 2026-04-28 06:10:42.504 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:10:43.796 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-28 06:20:25.160 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-28 06:20:25.173 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-28 06:20:25.177 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-28 06:20:26.591 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:20:30.605 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-28 06:20:30.727 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-28 06:20:30.728 [main] BaseTest - Testing with Email: sownd@gmail.com
+[INFO ] 2026-04-28 06:20:38.945 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-28 06:20:38.988 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:20:39.998 [main] BaseTest - Browser closed
+[INFO ] 2026-04-28 06:20:40.003 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:20:42.174 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-28 06:20:42.227 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-28 06:20:42.245 [main] BaseTest - Testing with Email: sowndariya@gmail.com
+[INFO ] 2026-04-28 06:20:47.918 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-28 06:20:47.954 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:20:50.041 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-28 06:20:50.066 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-28 06:20:50.070 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-28 06:20:50.079 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-28 06:20:50.160 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:20:53.076 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-28 06:20:53.100 [main] BaseTest - Search Test started
+[INFO ] 2026-04-28 06:20:53.103 [main] BaseTest - Keyword: mac
+[INFO ] 2026-04-28 06:21:13.297 [main] BaseTest - Search executed
+[INFO ] 2026-04-28 06:21:13.311 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:21:14.038 [main] BaseTest - Browser closed
+[INFO ] 2026-04-28 06:21:14.042 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:21:16.470 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-28 06:21:16.533 [main] BaseTest - Search Test started
+[INFO ] 2026-04-28 06:21:16.534 [main] BaseTest - Keyword: xyz
+[INFO ] 2026-04-28 06:21:53.665 [main] BaseTest - Search executed
+[INFO ] 2026-04-28 06:21:53.695 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:21:56.673 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-28 06:21:56.693 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-28 06:21:56.697 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-28 06:21:56.702 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-28 06:21:56.773 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:21:59.242 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-28 06:21:59.565 [main] BaseTest - Valid Login Test
+[INFO ] 2026-04-28 06:21:59.575 [main] BaseTest - Email: sowndariya@gmail.com
+[INFO ] 2026-04-28 06:22:07.510 [main] BaseTest - Login successful
+[INFO ] 2026-04-28 06:22:07.544 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:22:08.536 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-28 06:28:22.927 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-28 06:28:22.939 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-28 06:28:22.943 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-28 06:28:24.191 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:28:28.139 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-28 06:28:28.244 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-28 06:28:28.247 [main] BaseTest - Testing with Email: sownd@gmail.com
+[INFO ] 2026-04-28 06:28:39.262 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-28 06:28:39.293 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:28:40.542 [main] BaseTest - Browser closed
+[INFO ] 2026-04-28 06:28:40.548 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:28:42.623 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-28 06:28:42.671 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-28 06:28:42.676 [main] BaseTest - Testing with Email: sowndariya@gmail.com
+[INFO ] 2026-04-28 06:28:46.797 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-28 06:28:46.810 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:28:47.260 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-28 06:28:47.281 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-28 06:28:47.283 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-28 06:28:47.285 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-28 06:28:47.364 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:28:49.607 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-28 06:28:49.625 [main] BaseTest - Search Test started
+[INFO ] 2026-04-28 06:28:49.626 [main] BaseTest - Keyword: mac
+[INFO ] 2026-04-28 06:28:54.141 [main] BaseTest - Search executed
+[INFO ] 2026-04-28 06:28:54.152 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:28:54.627 [main] BaseTest - Browser closed
+[INFO ] 2026-04-28 06:28:54.630 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:28:56.453 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-28 06:28:56.480 [main] BaseTest - Search Test started
+[INFO ] 2026-04-28 06:28:56.486 [main] BaseTest - Keyword: xyz
+[INFO ] 2026-04-28 06:29:09.691 [main] BaseTest - Search executed
+[INFO ] 2026-04-28 06:29:09.708 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:29:10.680 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-28 06:29:10.700 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-28 06:29:10.703 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-28 06:29:10.704 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-28 06:29:10.752 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:29:12.904 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-28 06:29:12.944 [main] BaseTest - Valid Login Test
+[INFO ] 2026-04-28 06:29:12.951 [main] BaseTest - Email: sowndariya@gmail.com
+[INFO ] 2026-04-28 06:29:18.287 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:29:18.835 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-28 06:44:03.656 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-28 06:44:03.674 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-28 06:44:03.683 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-28 06:44:05.102 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:44:08.606 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-28 06:44:08.683 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-28 06:44:08.686 [main] BaseTest - Testing with Email: sownd@gmail.com
+[INFO ] 2026-04-28 06:44:24.492 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-28 06:44:24.526 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:44:25.981 [main] BaseTest - Browser closed
+[INFO ] 2026-04-28 06:44:25.985 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:44:28.532 [main] BaseTest - Browser started successfully
+[WARN ] 2026-04-28 06:44:28.559 [main] BaseTest - Invalid Login Test started
+[WARN ] 2026-04-28 06:44:28.564 [main] BaseTest - Testing with Email: sowndariya@gmail.com
+[INFO ] 2026-04-28 06:44:34.153 [main] BaseTest - Error message displayed
+[INFO ] 2026-04-28 06:44:34.163 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:44:34.637 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-28 06:44:34.663 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-28 06:44:34.666 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-28 06:44:34.670 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-28 06:44:34.750 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:44:37.052 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-28 06:44:37.140 [main] BaseTest - Search Test started
+[INFO ] 2026-04-28 06:44:37.141 [main] BaseTest - Keyword: mac
+[INFO ] 2026-04-28 06:44:49.463 [main] BaseTest - Search executed
+[INFO ] 2026-04-28 06:44:49.472 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:44:49.971 [main] BaseTest - Browser closed
+[INFO ] 2026-04-28 06:44:49.977 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:44:52.782 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-28 06:44:52.795 [main] BaseTest - Search Test started
+[INFO ] 2026-04-28 06:44:52.796 [main] BaseTest - Keyword: xyz
+[INFO ] 2026-04-28 06:45:12.292 [main] BaseTest - Search executed
+[INFO ] 2026-04-28 06:45:12.309 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:45:12.836 [main] BaseTest - Browser closed
+[DEBUG] 2026-04-28 06:45:12.861 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-04-28 06:45:12.866 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-04-28 06:45:12.869 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-04-28 06:45:12.923 [main] BaseTest - Starting browser
+[INFO ] 2026-04-28 06:45:14.973 [main] BaseTest - Browser started successfully
+[INFO ] 2026-04-28 06:45:14.990 [main] BaseTest - Valid Login Test
+[INFO ] 2026-04-28 06:45:14.997 [main] BaseTest - Email: sowndariya@gmail.com
+[INFO ] 2026-04-28 06:45:23.418 [main] BaseTest - Login successful
+[INFO ] 2026-04-28 06:45:23.428 [main] BaseTest - Closing browser
+[INFO ] 2026-04-28 06:45:24.040 [main] BaseTest - Browser closed

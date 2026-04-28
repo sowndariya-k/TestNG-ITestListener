@@ -1,0 +1,116 @@
+[2026-04-22 11:12:36.027] [main] INFO  DPExcel - Reading Excel file from path: C:\Users\Sowndariya\Desktop\Expleo\TestNG\tutorialNinja/src/test/resources/TestData.xlsx
+[2026-04-22 11:12:36.029] [main] INFO  DPExcel - Triggered from method: loginTest
+[2026-04-22 11:12:36.029] [main] INFO  DPExcel - Fetching data from Sheet1
+[2026-04-22 11:12:36.030] [main] INFO  DPExcel - Opening Excel file: C:\Users\Sowndariya\Desktop\Expleo\TestNG\tutorialNinja/src/test/resources/TestData.xlsx
+[2026-04-22 11:12:36.546] [main] INFO  DPExcel - Total rows: 4
+[2026-04-22 11:12:36.546] [main] INFO  DPExcel - Total columns: 3
+[2026-04-22 11:12:36.551] [main] INFO  DPExcel - Excel data read successfully for sheet: Sheet1
+[2026-04-22 11:12:36.564] [main] INFO  BaseTest - Starting browser setup
+[2026-04-22 11:12:37.958] [main] INFO  BaseTest - Browser launched successfully
+[2026-04-22 11:12:37.976] [main] INFO  BaseTest - Login Test Started
+[2026-04-22 11:12:37.976] [main] INFO  BaseTest - Input Email: sowndariya@gmail.com
+[2026-04-22 11:12:38.976] [main] INFO  BaseTest - Valid login scenario
+[2026-04-22 11:12:38.996] [main] ERROR BaseTest - Login failed for valid user
+java.lang.AssertionError: Valid login failed expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.test.base.BaseTest.loginTest(BaseTest.java:53)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+[2026-04-22 11:12:39.009] [main] INFO  BaseTest - Closing browser
+[2026-04-22 11:12:39.199] [main] INFO  BaseTest - Browser closed successfully
+[2026-04-22 11:12:39.200] [main] INFO  BaseTest - Starting browser setup
+[2026-04-22 11:12:40.041] [main] INFO  BaseTest - Browser launched successfully
+[2026-04-22 11:12:40.048] [main] INFO  BaseTest - Login Test Started
+[2026-04-22 11:12:40.049] [main] INFO  BaseTest - Input Email: sownd@gmail.com
+[2026-04-22 11:12:40.937] [main] WARN  BaseTest - Invalid login scenario
+[2026-04-22 11:12:41.670] [main] INFO  BaseTest - Error message displayed as expected
+[2026-04-22 11:12:41.671] [main] INFO  BaseTest - Login Test Completed
+[2026-04-22 11:12:41.674] [main] INFO  BaseTest - Closing browser
+[2026-04-22 11:12:41.827] [main] INFO  BaseTest - Browser closed successfully
+[2026-04-22 11:12:41.834] [main] INFO  BaseTest - Starting browser setup
+[2026-04-22 11:12:42.582] [main] INFO  BaseTest - Browser launched successfully
+[2026-04-22 11:12:42.586] [main] INFO  BaseTest - Login Test Started
+[2026-04-22 11:12:42.586] [main] INFO  BaseTest - Input Email: sowndariya@gmail.com
+[2026-04-22 11:12:43.546] [main] WARN  BaseTest - Invalid login scenario
+[2026-04-22 11:12:44.300] [main] INFO  BaseTest - Error message displayed as expected
+[2026-04-22 11:12:44.301] [main] INFO  BaseTest - Login Test Completed
+[2026-04-22 11:12:44.304] [main] INFO  BaseTest - Closing browser
+[2026-04-22 11:12:44.450] [main] INFO  BaseTest - Browser closed successfully
+[2026-04-22 11:12:44.452] [main] INFO  DPExcel - Reading Excel file from path: C:\Users\Sowndariya\Desktop\Expleo\TestNG\tutorialNinja/src/test/resources/TestData.xlsx
+[2026-04-22 11:12:44.452] [main] INFO  DPExcel - Triggered from method: searchTest
+[2026-04-22 11:12:44.452] [main] INFO  DPExcel - Fetching data from Sheet2
+[2026-04-22 11:12:44.452] [main] INFO  DPExcel - Opening Excel file: C:\Users\Sowndariya\Desktop\Expleo\TestNG\tutorialNinja/src/test/resources/TestData.xlsx
+[2026-04-22 11:12:44.475] [main] INFO  DPExcel - Total rows: 6
+[2026-04-22 11:12:44.475] [main] INFO  DPExcel - Total columns: 2
+[2026-04-22 11:12:44.476] [main] INFO  DPExcel - Excel data read successfully for sheet: Sheet2
+[2026-04-22 11:12:44.477] [main] INFO  BaseTest - Starting browser setup
+[2026-04-22 11:12:45.213] [main] INFO  BaseTest - Browser launched successfully
+[2026-04-22 11:12:45.220] [main] INFO  BaseTest - Search Test Started
+[2026-04-22 11:12:45.220] [main] INFO  BaseTest - Search Keyword: iphone
+[2026-04-22 11:12:46.430] [main] INFO  BaseTest - Valid search scenario
+[2026-04-22 11:12:46.459] [main] INFO  BaseTest - Search results found
+[2026-04-22 11:12:46.459] [main] INFO  BaseTest - Search Test Completed
+[2026-04-22 11:12:46.463] [main] INFO  BaseTest - Closing browser
+[2026-04-22 11:12:46.642] [main] INFO  BaseTest - Browser closed successfully
+[2026-04-22 11:12:46.643] [main] INFO  BaseTest - Starting browser setup
+[2026-04-22 11:12:47.373] [main] INFO  BaseTest - Browser launched successfully
+[2026-04-22 11:12:47.383] [main] INFO  BaseTest - Search Test Started
+[2026-04-22 11:12:47.384] [main] INFO  BaseTest - Search Keyword: mac
+[2026-04-22 11:12:48.486] [main] INFO  BaseTest - Valid search scenario
+[2026-04-22 11:12:48.509] [main] INFO  BaseTest - Search results found
+[2026-04-22 11:12:48.510] [main] INFO  BaseTest - Search Test Completed
+[2026-04-22 11:12:48.514] [main] INFO  BaseTest - Closing browser
+[2026-04-22 11:12:49.186] [main] INFO  BaseTest - Browser closed successfully
+[2026-04-22 11:12:49.188] [main] INFO  BaseTest - Starting browser setup
+[2026-04-22 11:12:50.067] [main] INFO  BaseTest - Browser launched successfully
+[2026-04-22 11:12:50.070] [main] INFO  BaseTest - Search Test Started
+[2026-04-22 11:12:50.071] [main] INFO  BaseTest - Search Keyword: xyz
+[2026-04-22 11:12:51.111] [main] WARN  BaseTest - Invalid search scenario
+[2026-04-22 11:12:51.142] [main] INFO  BaseTest - No product message displayed as expected
+[2026-04-22 11:12:51.143] [main] INFO  BaseTest - Search Test Completed
+[2026-04-22 11:12:51.148] [main] INFO  BaseTest - Closing browser
+[2026-04-22 11:12:51.486] [main] INFO  BaseTest - Browser closed successfully
+[2026-04-22 11:12:51.488] [main] INFO  BaseTest - Starting browser setup
+[2026-04-22 11:12:52.313] [main] INFO  BaseTest - Browser launched successfully
+[2026-04-22 11:12:52.317] [main] INFO  BaseTest - Search Test Started
+[2026-04-22 11:12:52.318] [main] INFO  BaseTest - Search Keyword: 
+[2026-04-22 11:12:53.446] [main] WARN  BaseTest - Invalid search scenario
+[2026-04-22 11:12:53.476] [main] INFO  BaseTest - No product message displayed as expected
+[2026-04-22 11:12:53.476] [main] INFO  BaseTest - Search Test Completed
+[2026-04-22 11:12:53.483] [main] INFO  BaseTest - Closing browser
+[2026-04-22 11:12:53.665] [main] INFO  BaseTest - Browser closed successfully
+[2026-04-22 11:12:53.667] [main] INFO  BaseTest - Starting browser setup
+[2026-04-22 11:12:54.511] [main] INFO  BaseTest - Browser launched successfully
+[2026-04-22 11:12:54.516] [main] INFO  BaseTest - Search Test Started
+[2026-04-22 11:12:54.516] [main] INFO  BaseTest - Search Keyword: 
+[2026-04-22 11:12:55.557] [main] WARN  BaseTest - Invalid search scenario
+[2026-04-22 11:12:55.581] [main] INFO  BaseTest - No product message displayed as expected
+[2026-04-22 11:12:55.582] [main] INFO  BaseTest - Search Test Completed
+[2026-04-22 11:12:55.594] [main] INFO  BaseTest - Closing browser
+[2026-04-22 11:12:55.834] [main] INFO  BaseTest - Browser closed successfully
